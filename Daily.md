@@ -48,7 +48,7 @@ Speaker resistance value: passive vs. active.
 
 Excuse the green:
 
-![speaker preliminary scheme](speakerprelimscheme.png) 
+![speaker preliminary scheme](https://imgur.com/a/EnMA5) 
 
 #### Legend: 
 
