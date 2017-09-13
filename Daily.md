@@ -78,3 +78,43 @@ Four components thus far:
 
 Something with more kinetic activity should be incorporated; something that rattles or vibrates or grinds. Gears, ball bearings, anything with a mechano-kinetic edge. 
 
+## 9/12/17
+
+Why did I take the class? What do I want to accomplish with these projects? I'm hoping to get an introduction to handmade electronic music. Instructor and resources make this very accessible. For the first project, I envision myself making first making an instrument that offers a wide variety of noise making potential and the skills to make more instruments that do the same. I envision any music I make from these projects falling in the realm of harsh noise and dark ambient stuff since the material lends to it so well. It could also make scoring old horror movies more interactive: live noise electronics just like a live orchestra. 
+
+### Instrument design
+The plan is to still create an instrument with a variety of objects and timbres. Dissatisfying results with pitched sounds make me want to focus on building an instrument focused mostly on rhythmic musical potential. The length of the piece of wood I started out with was a good choice and now the task is to effectively use the space and install a variety of potential percussive noise-objects. Updated components:
+
+1. line of nails
+2. lamp head
+3. guitar string
+4. bass tines 
+
+Other desired sounds and potential components: rattles, vibrations, grinding, jangles, ripping, cracking, thudding, raining, bouncing, or spinning. Ball bearings, gears, motors, paper, throwaway wood, rubber, keys, chimes. Keep a lookout. 
+
+### Speaker specs
+* 2 channel stereo 
+* Volume adjustment
+* On/off switch
+* Power LED
+* Double input for two instruments/stereo setup
+
+Components: 
+
+* 6 in. speakers
+* Amp
+* Input jacks
+* Volume knob
+* Power LED
+* on/off switch
+
+### Case interior
+
+L: 20.25 in
+W: 8.5 in
+
+### To-do, next time:
+* Saw out speaker holes, (double check measurements)
+* Clean case interior
+* Further instrument sketches, test, add crackling wood
+* Read relevant text
