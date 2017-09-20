@@ -118,3 +118,22 @@ W: 8.5 in
 * Clean case interior
 * Further instrument sketches, test, add crackling wood
 * Read relevant text
+
+## 9/19/17
+
+Mistakenly soldered the 1/4" jacks to the audio out cables meant for the speaker. Buy a stereo 1/8" to dual 1/4" cable for speaker input.
+
+French press came with some styrofoam to potentially be used in the instrument
+
+![](https://tinyurl.com/y76p2yhl)
+
+Add the styrofoam stage and/or styrofoam bowl for water sounds. Test if the styrofoam bowl can pick up sounds through the contact mic. 
+
+### Future plans for project
+
+Aim to finish instrument, soldering everything, and speaker after next Thursday, one week before due to make time for troubleshooting and revisions. Do any instrument work outside of class, dedicate any in-class time to doing more questionable work: installing components and using unwieldy equipment. 
+
+For the final project in February, I could use two (or more) speakers, hopefully directional in nature, connected to either a motion or light detector, to be determined and planned in the future. 
+
+* insert styrofoam addition
+* insert circuit scheme 
