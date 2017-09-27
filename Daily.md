@@ -137,3 +137,25 @@ For the final project in February, I could use two (or more) speakers, hopefully
 
 * insert styrofoam addition
 * insert circuit scheme 
+
+## 9/26/17
+Sound system project due Oct 10. Circumference of speaker hole: 17". Diameter for saw: 10.82"
+
+Soldered the 1/4 inch input jacks.
+
+Potentiometer wires are too short, will need to get longer wires for furthest speaker; plan lengths of wires and position of components beforehand. 
+
+I suppose I wanted to have a power switch and an LED. 
+
+Need to have some kind of panel for the input and potentiometer. Will reinforcement be needed for the two speakers side of the case.
+
+### Thursday
+* Drill speaker holes
+* Install speakers and amp (battery hopefully coming Thursday)
+* Power LED and switch
+
+### ii installation 
+Is it 2 or ii or II or 11? Impressed with the whole installation; it's exciting to know that kind of stuff is being made at UVA. The feeling was some combination of haunted house, carnival games, and a weird Chuck E Cheese with other confused people interacting with the various pieces. The creation of a specific audio-visual space and atmosphere is very interesting. I can only imagine how much work went into setting up the lighting, the things hanging from the ceiling, the sound system, and everything I don't even know. For the final piece in Feb, I definitely want to recreate some aspects like:
+
+* black atmosphere
+* surround sound, audio visual space
