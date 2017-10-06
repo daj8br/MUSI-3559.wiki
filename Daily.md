@@ -159,3 +159,21 @@ Is it 2 or ii or II or 11? Impressed with the whole installation; it's exciting 
 
 * black atmosphere
 * surround sound, audio visual space
+
+## 10/5/17
+
+Today:
+
+* Screwed in speakers 
+* Drilled holes for side panel jacks
+
+ASAP: 
+
+* Saw hole for panel 
+* Install battery and route power cables 
+* Test and finish with speakers
+
+* Go into each class with a plan
+* especially problematic since i'm spent when i come in on thursdays
+
+Starting to notice some trends in work habits for this class. Like everything else, productivity and ability to focus reaches a minimum at the end of the day, usually when the sun goes down. After that, it's extremely difficult to get real work done and the time should be left for menial tasks and shallow work. This is a problem of course, since this class is done entirely in the evening. I've noticed that after entire classes, not much seems to have gotten done. Simple tasks take longer and are more prone to elementary mistakes. This can only be expected if prime work hours have passed. I certainly need to move time around to get work in the morning. It's absolutely necessary to finish this project, but something that should be put into routine for the next project. 
