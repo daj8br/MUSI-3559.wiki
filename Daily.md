@@ -177,3 +177,7 @@ ASAP:
 * especially problematic since i'm spent when i come in on thursdays
 
 Starting to notice some trends in work habits for this class. Like everything else, productivity and ability to focus reaches a minimum at the end of the day, usually when the sun goes down. After that, it's extremely difficult to get real work done and the time should be left for menial tasks and shallow work. This is a problem of course, since this class is done entirely in the evening. I've noticed that after entire classes, not much seems to have gotten done. Simple tasks take longer and are more prone to elementary mistakes. This can only be expected if prime work hours have passed. I certainly need to move time around to get work in the morning. It's absolutely necessary to finish this project, but something that should be put into routine for the next project. 
+
+## 10/10/17
+
+Show and tell went well. I surprised myself how much I was able to perform on the instrument with only a few nails and pieces of metal. I'm pleased to say that studying music and exposure to everything in new music ensemble has had a real effect on my confidence to just make noise, and then play with those noises to achieve something musical. I'm not sure if I'll ever use the instrument again but will definitely make more in the future to experiment with noisemaking and with contact microphones. If what Peter said is true, I should consider getting another amp, one where the right speaker channel isn't dead, and then resolder everything to get the both speakers working. 
