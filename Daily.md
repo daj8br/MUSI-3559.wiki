@@ -181,3 +181,28 @@ Starting to notice some trends in work habits for this class. Like everything el
 ## 10/10/17
 
 Show and tell went well. I surprised myself how much I was able to perform on the instrument with only a few nails and pieces of metal. I'm pleased to say that studying music and exposure to everything in new music ensemble has had a real effect on my confidence to just make noise, and then play with those noises to achieve something musical. I'm not sure if I'll ever use the instrument again but will definitely make more in the future to experiment with noisemaking and with contact microphones. If what Peter said is true, I should consider getting another amp, one where the right speaker channel isn't dead, and then resolder everything to get the both speakers working. 
+
+## 10/7/17
+
+Pulled the trigger on Max/MSP. Seemed like a reasonable purchase with the student pricing and using it for inside and outside classroom settings. Stuff I hopefully want to do with Max:
+
+* Process and play sound clips through multiple speakers
+* Sound activation through real time sensors: light, movement, mechanical distrubances 
+* Wireless communication between speakers and other devices for aesthetic reasons
+
+This list will surely be extended to become more specific. The real question is how much I want to spend on a recorder to compile sounds. 
+
+Spent today in class making basic square synths. 
+
+* insert picture of square synth breadbox so far, forgot phone today
+
+Achieved so far: button activated two voice square wave with photosensor and potentiometer. In the future I would like to experiment with up to all six voices, or perhaps just getting two exquisite voices, three square waves each. 
+
+**Synth in the speaker system? Only if I get the replacement amp, otherwise it might be easier to have the synth separate**
+
+Some big synth ideas: 
+
+* Theremin-like motion activated sound
+* Some kind of keyboard interface
+* LED indicators 
+* 
