@@ -205,4 +205,19 @@ Some big synth ideas:
 * Theremin-like motion activated sound
 * Some kind of keyboard interface
 * LED indicators 
-* 
+
+## 10/24/17 
+Finally have a half-decent idea for the synth project: an octahedron (formerly dodecahedron but that's too many faces) with a speaker and a different sensor/input on each of the 8 faces. The 8 faces will each have a function: 
+
+1. Speaker/output jack
+2. Photoresister
+3. Potentiometer
+4. Fader potentiometer
+5. Pressure input
+6. Motion resistor of some kind???
+7. something else idk yet
+8. something else idk yet 
+
+Need to 3D print the octahedron container for the synth. Thinking of printing two halves that can be easily combined and taken apart for easy synth assembly. 
+
+Working today was pretty productive. I think I'm beginning to get a grip on how the hex-Schmidt synth set-up works. Since more than 4 square synth voices isn't going to be very interesting, that final synth should have some kind of on/off switch or button function for each face. The idea is that the user discovers the functions of the synth while investigating it's curiously distinct shape; an octahedron may be simple but the same idea could be extended to more complex shapes. 
