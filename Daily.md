@@ -224,3 +224,25 @@ Working today was pretty productive. I think I'm beginning to get a grip on how 
 
 ## 11/7/17
 Synth project deadline. Presentation went well, better than expected but not as good as it could've been. Glad that I finally got sounds coming out and the initial design of the tetrahedron synth enclosure turned out to be planned 90% of the way there. The only preparation that was off was a few minor details like buttons and LEDS and then the size of the triangular faces, which could've been bigger. If it weren't for the small faces, the synth probably would've been assembled just like I imagined. On reflection it felt more like designing a toy rather than an instrument. I meant it to be something that somebody discovers and makes noise with out of curiosity. The sound making is done in conjunction with satisfying the player's curiosity with the shape. It's definitely still an option to scale up to octa/hexa/dodecahedrons in the future for more advanced enclosures. 
+
+## 11/14/17 
+
+### plans for controller project
+Totally on board with the mutantrumpet inspired controller. Honestly not sure what idea I had before because live processing trumpet sounds is obviously so much better and I've been wanting to do it for a while. Here's a list of things I would eventually want to put into the interface, although for times' sake I'll have to settle for the most immediately feasible: 
+
+* Sampling
+* Delay
+* Reverb
+* Pitch shifter
+* Sequencer
+* Contact mic
+
+Which would all have to be mapped by some possible sensors:
+
+* Potentiometers
+* Buttons
+* Switches
+* Microphones 
+* Pressure sensors
+
+I think the biggest challenge is going to be 1) processing live sound which would require a microphone connected to Max, 2) building Max patches for signal processing 3) construction of the controller that is comfortably integrated into the trumpet. 
