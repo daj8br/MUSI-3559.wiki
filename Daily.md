@@ -246,3 +246,25 @@ Which would all have to be mapped by some possible sensors:
 * Pressure sensors
 
 I think the biggest challenge is going to be 1) processing live sound which would require a microphone connected to Max, 2) building Max patches for signal processing 3) construction of the controller that is comfortably integrated into the trumpet. 
+
+## 11/28/17 
+Update on final trumpet controller project. 
+
+* 1 button (sampler), panel
+* 1 switch (trigger repeated sample playback/looper), panel
+* 1 FSM (reverb/delay/pitch shifter?), first valve for left thumb
+* 1 slider (rever/delay/pitch shifter?), ???
+
+Still need to cop a micro-USB cable for data transfer. 
+
+### Questions/concerns
+How will all this be comfortably attached to the trumpet? Buttons and switch will go on the newly added panel, zip-tied to the valves. 
+
+what microphone or recording set-up will be done to process the sound? This still needs clearing up. 
+
+Simultaneity of operations. Be able to trigger everything simultaneously, however tricky that may be, physically and programmatically. 
+
+### Geography of things 
+The switch is difficult to easily integrate into the normal trumpet grip. The new idea is to add a panel onto the valves with the button and the trigger. Panel is a 3" x 1.5" rectangle. Will have to do another iteration to position the button/switch better. Button uses the 9/32 drill bit. Switch uses the 1/4 drill bit. 
+
+god knows what trouble all the programming and live recording sounds is going to cause
