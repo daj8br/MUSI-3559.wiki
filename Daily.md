@@ -272,3 +272,14 @@ Simultaneity of operations. Be able to trigger everything simultaneously, howeve
 The switch is difficult to easily integrate into the normal trumpet grip. The new idea is to add a panel onto the valves with the button and the trigger. Panel is a 3" x 1.5" rectangle. Will have to do another iteration to position the button/switch better. Button uses the 9/32 drill bit. Switch uses the 1/4 drill bit. 
 
 god knows what trouble all the programming and live recording sounds is going to cause
+
+## 12/5/17 - LAST CLASS OF SEMESTER 
+Did not finish electro-trumpet before classes were out, but things are not hopeless. It should all be finished before the week is out for the show-and-tell on Monday. New developments: 
+
+* Proto-board soldering is challenging: space out the buttons and adjust Max patch to match the signal/receiver inputs 
+* More iterations will be required for easy integration into trumpet; more buttons than expected and where will the potentiometer and slider go? 
+* This computer will not be suitable for a Teensy + interface setup; at least 2 USBs needed
+* If it can be fit into the current set-up add the FSR-reverb back in
+* Consider adjusting MAX patch so that the pitch shifter can make discrete pitch adjustments 
+
+Monday: Show-and-tell 5-7 and 1000 word write-up on final project. 
